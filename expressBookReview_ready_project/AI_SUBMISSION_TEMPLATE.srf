@@ -1,0 +1,68 @@
+Task 1 - githubrepo
+https://github.com/YOUR_GITHUB_USERNAME/expressBookReview
+
+Task 2 - getallbooks
+curl command:
+curl http://localhost:5000/
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 3 - getbooksbyISBN
+curl command:
+curl http://localhost:5000/isbn/1
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 4 - getbooksbyauthor
+curl command:
+curl http://localhost:5000/author/Chinua%20Achebe
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 5 - getbooksbytitle
+curl command:
+curl http://localhost:5000/title/Things%20Fall%20Apart
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 6 - getbookreview
+curl command:
+curl http://localhost:5000/review/1
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 7 - register
+curl command:
+curl -X POST http://localhost:5000/register -H "Content-Type: application/json" -d '{"username":"baqhir","password":"1234"}'
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 8 - login
+curl command:
+curl -X POST http://localhost:5000/customer/login -H "Content-Type: application/json" -d '{"username":"baqhir","password":"1234"}' -c cookies.txt
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 9 - reviewadded
+curl command:
+curl -X PUT http://localhost:5000/customer/auth/review/1 -H "Content-Type: application/json" -d '{"review":"This is a very good book"}' -b cookies.txt
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 10 - deletereview
+curl command:
+curl -X DELETE http://localhost:5000/customer/auth/review/1 -b cookies.txt
+
+output:
+PASTE_OUTPUT_HERE
+
+Task 11 - general.js
+https://github.com/YOUR_GITHUB_USERNAME/expressBookReview/blob/main/router/general.js
